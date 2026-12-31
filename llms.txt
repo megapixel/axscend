@@ -1,0 +1,35 @@
+# Axscend
+
+> Axscend Pte. Ltd. is a Singapore company with two services.
+> AI Visibility makes a business understood, trusted and selected by AI
+> assistants such as ChatGPT, Gemini, Perplexity and Claude, which is also
+> called answer engine optimisation (AEO) or generative engine optimisation
+> (GEO). AI Automation builds AI workflows inside the business, with a named
+> person approving anything that carries consequence.
+
+Every engagement starts with a free AI Visibility Check: we run the client's
+category across the assistants their buyers use and walk the result through on
+a short call. No obligation, and the result is theirs either way.
+
+## Pages
+- [https://axscend.ai/](https://axscend.ai/): Home. What Axscend does, in one line, and the two services.
+- [https://axscend.ai/services/](https://axscend.ai/services/): Both services and how to choose between them.
+- [https://axscend.ai/services/ai-visibility/](https://axscend.ai/services/ai-visibility/): AI Visibility: answer engine optimisation (AEO and GEO). What gets built, and the eleven items.
+- [https://axscend.ai/services/ai-automation/](https://axscend.ai/services/ai-automation/): AI Automation: workflows with a named person approving anything that carries consequence.
+- [https://axscend.ai/ai_check/](https://axscend.ai/ai_check/): The free AI Visibility Check. The single way to start.
+- [https://axscend.ai/about/](https://axscend.ai/about/): The company, the two founders and the delivery record.
+- [https://axscend.ai/contact/](https://axscend.ai/contact/): How to reach Axscend.
+- [https://axscend.ai/terms/](https://axscend.ai/terms/): Terms of Service.
+- [https://axscend.ai/privacy/](https://axscend.ai/privacy/): Privacy Policy, Singapore PDPA.
+
+## Facts
+- Legal name: Axscend Pte. Ltd. Incorporated in Singapore, 8 June 2026.
+- Address: 1 Pegu Road, #01-02, Singapore 328358.
+- Contact: contact@axscend.ai
+- Founders: Calvert Tay (Founder and CEO, business development, marketing,
+  outreach and strategy) and Jerry Lim Yishun (Co-founder and CTO, technology,
+  product and all technical delivery).
+- Serves: Singapore SMEs, primarily.
+- Axscend does not guarantee rankings or appearances in any AI assistant, and
+  measures against the client's own baseline instead.
+- Pricing is not published. Scope is agreed on a call.
