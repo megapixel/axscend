@@ -1,0 +1,14 @@
+{
+  "name": "Axscend",
+  "short_name": "Axscend",
+  "description": "AI visibility and AI automation for Singapore businesses.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#04050e",
+  "theme_color": "#04050e",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

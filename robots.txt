@@ -1,0 +1,6 @@
+# axscend.ai
+# AI crawlers are welcome. Being readable to them is the entire product.
+User-agent: *
+Allow: /
+
+Sitemap: https://axscend.ai/sitemap.xml
